@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Our Little Universe ♡</title>
+<style>
+:root{--rose:#e85d75;--ink:#512d3a;--cream:#fff8f6;--pink:#ffe3e8}
+*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font-family:Georgia,serif}
+header{min-height:88vh;display:grid;place-items:center;text-align:center;padding:32px 18px;background:radial-gradient(circle at 20% 20%,#fff 0 8%,transparent 30%),linear-gradient(145deg,#ffe6eb,#fff6f0)}
+.hero{max-width:760px}.eyebrow{letter-spacing:4px;text-transform:uppercase;font:12px Arial;color:#b65a70}
+h1{font-size:clamp(42px,9vw,78px);line-height:1.03;margin:18px 0;color:#9d4059}
+.hero p{font-size:19px;line-height:1.7}.heart{font-size:38px;color:var(--rose);animation:pulse 1.4s infinite}
+@keyframes pulse{50%{transform:scale(1.2)}}
+nav{position:sticky;top:0;background:#fffaf8eF;backdrop-filter:blur(8px);display:flex;justify-content:center;gap:18px;padding:14px;z-index:5;flex-wrap:wrap}
+nav a{color:#9d4059;text-decoration:none;font:12px Arial;font-weight:bold}
+section{padding:68px 18px;max-width:1000px;margin:auto}h2{text-align:center;color:#9d4059;font-size:34px;margin:0 0 12px}
+.sub{text-align:center;color:#966d77;margin:0 auto 30px;line-height:1.6}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.card{background:white;border:1px solid #f5d5dc;border-radius:20px;padding:20px;box-shadow:0 8px 25px #8b43500c}
+.photo{height:260px;border-radius:15px;background:linear-gradient(135deg,#ffe0e7,#fff2e8);display:grid;place-items:center;overflow:hidden;color:#a45a6c;text-align:center}
+.photo img{width:100%;height:100%;object-fit:cover}.photo span{padding:16px}
+button{border:0;border-radius:999px;padding:12px 20px;background:var(--rose);color:white;font-weight:bold;cursor:pointer;margin-top:10px}
+button:hover{filter:brightness(.95)}.soft{background:#ffe8ed;color:#963f58}
+input{max-width:100%;margin:8px 0} .question{font-size:20px;line-height:1.5}
+.answer{display:block;width:100%;text-align:left;margin:9px 0;background:#fff0f3;color:#79394d;border:1px solid #f4ccd5}
+.answer.correct{background:#d9f5df!important;color:#176b32!important;border:2px solid #42a85d!important}.answer.wrong{background:#fecaca!important;color:#991b1b!important;border:2px solid #dc2626!important;}.tulip{font-size:64px;line-height:1.2;margin:8px 0}
+#quizResult,#gameResult{font-weight:bold;color:#a33e5a;min-height:28px;margin-top:14px}
+.note{font-size:13px;color:#987783;line-height:1.6}
+footer{text-align:center;padding:40px 15px;background:#ffe8ed;color:#9d4059}
+.love-letter{font-size:19px;line-height:1.9;text-align:center;max-width:700px;margin:auto}
+</style>
+</head>
+<body>
+<header id="top"><div class="hero">
+<div class="eyebrow">A tiny corner of the internet, just for us</div>
+<div class="heart">♥</div>
+<h1>Our Little<br>Universe</h1>
+<p>For my favourite person — a little collection of memories, smiles, silly questions and all the love I have for you.</p>
+<p><strong>To: My favourite girl ♡</strong></p>
+<a href="#letter"><button>Open your little surprise</button></a>
+</div></header>
+<nav><a href="#letter">A NOTE</a><a href="#memories">OUR MEMORIES</a><a href="#quiz">COUPLE QUIZ</a><a href="#game">LOVE GAME</a><a href="#music">OUR SONG</a></nav>
+
+<section id="letter">
+<h2>A little note for you</h2><p class="sub">Read this whenever you need a reminder.</p>
+<div class="card love-letter">If I could keep one place in this whole world, it would be right beside you. Thank you for being my favourite notification, my unexpected smile, and the person who makes ordinary days feel special. This little website is not perfect — just like us — but every bit of it is made with love. <br><strong>I'm so lucky to have you. ♡</strong></div>
+</section>
+
+<section id="memories">
+<h2>My favourite view</h2><p class="sub">Eight little moments, saved in one place. ♡</p>
+<div class="grid">
+<div class="card"><div class="photo"><img src="photos/jpeg 1.jpg" alt="Our photo 1"></div><p><strong>That beautiful smile</strong><br><span class="note">A moment I wish I could pause.</span></p></div>
+<div class="card"><div class="photo"><img src="photos/jpeg 2.jpg" alt="Our photo 2"></div><p><strong>Our little memory</strong><br><span class="note">One for the memory box.</span></p></div>
+<div class="card"><div class="photo"><img src="photos/jpeg 3.jpg" alt="Our photo 3"></div><p><strong>My favourite person</strong><br><span class="note">And a thousand more moments to come.</span></p></div>
+<div class="card"><div class="photo"><img src="photos/jpeg 4.jpg" alt="Our photo 4"></div><p><strong>A little piece of happiness</strong><br><span class="note">Saved here, close to my heart.</span></p></div>
+<div class="card"><div class="photo"><img src="photos/jpeg 5.jpg" alt="Our photo 5"></div><p><strong>Another lovely moment</strong><br><span class="note">A smile worth remembering.</span></p></div>
+<div class="card"><div class="photo"><img src="photos/jpeg 6.jpg" alt="Our photo 6"></div><p><strong>One more memory</strong><br><span class="note">A little photo, a lot of affection.</span></p></div>
+<div class="card"><div class="photo"><img src="photos/jpeg 7.jpg" alt="Our photo 7"></div><p><strong>Forever in my gallery</strong><br><span class="note">More moments to come. ♡</span></p></div>
+</div>
+<p class="note" style="text-align:center;margin-top:18px">Photo privacy: this website is public when hosted. Only add pictures you both feel comfortable sharing.</p>
+</section>
+
+<section id="quiz">
+<h2>How well do you know us?</h2><p class="sub">A tiny quiz for my favourite teammate.</p>
+<div class="card" style="max-width:650px;margin:auto">
+<div id="quizQuestion" class="question">1. What's my favourite thing about you?</div>
+<div id="quizAnswers"></div><div id="quizResult" aria-live="polite"></div>
+<button id="nextQuiz" class="soft" style="display:none">Next question</button>
+</div>
+</section>
+
+
+<section id="music">
+<h2>Our little soundtrack ♡</h2>
+<p class="sub">A song for the two of us. Press play whenever you want a little music.</p>
+<div class="card" style="max-width:650px;margin:auto;text-align:center">
+<div style="font-size:42px">🎵</div>
+<p><strong>Our song</strong></p>
+<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;border-radius:14px">
+  <iframe src="https://www.youtube-nocookie.com/embed/YyhLDLzMM1E?rel=0"
+    title="Bishrut Saikia - Dakuwal (Official Audio)"
+    style="position:absolute;inset:0;width:100%;height:100%;border:0"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</div>
+<p class="note">Bishrut Saikia — Dakuwal (Official Audio). Press play to listen; playback requires an internet connection.</p>
+</div>
+</section>
+
+<section id="game">
+<h2>Catch the hearts</h2><p class="sub">A very serious game with a very unserious prize: one extra hug.</p>
+<div class="card" style="max-width:650px;margin:auto;text-align:center">
+<p class="question">Tap the button and collect 5 hearts.</p>
+<div style="font-size:48px" id="hearts">♡ ♡ ♡ ♡ ♡</div>
+<p id="gameResult" aria-live="polite">Your score: 0 / 5</p>
+<button id="heartButton">Catch a heart ♥</button>
+<button id="resetGame" class="soft">Play again</button>
+</div>
+</section>
+
+<section style="text-align:center">
+<h2>One last thing...</h2><p class="sub">If you are reading this, you owe me a smile. And maybe a hug. ♡</p>
+<button onclick="alert('I love you. More than all the stars in this little universe. ♥')">Tap for a secret message</button>
+</section>
+<footer>Made with a whole lot of love ♥<br><span class="note">Our Little Universe · Just us, in our own little way.</span></footer>
+
+<script>
+const questions=[
+ {q:"HOW MUCH DOES HIMANGSHU LOVE YOU?",a:["NAPAI VAAL","BOHUT BESI","INFINITELY","YOU CAN'T EVEN IMAGINE"],why:"You already know the answer… you can't even measure it. ♡",correct:4},
+ {q:"HOW MUCH POTENTIAL DOES HIMANGSHU HAVE FOR HIS DIXITA TO MAINTAIN A HEALTHY RELATIONSHIP?",a:["BOHUT KOM","XUKAAN MOROM","DIXITAR OBIHONE SIPJURI LOBO HAI BAAKI HIMAAN","NAJANU"],why:"Healthy relationship mane duijone milikoi effort dibo lage. ❤️",correct:3},
+ {q:"WHAT DOES HIMANGSHU LOVE ABOUT DIXITA?",a:["XONG RAAG","MOROMOT LAAGI DHORA SWABHAB (CLINGINESS)","EI UPOROR KEITAA BHITOROTOR AATA HOBO DIA","HII KI KHBR EASY PROSNO DISU DIA CLICK KORA XUNKAALE, CLASS OT PHONE PITIKI ASA NOH? BEYA KOTHAA"],why:"Trick question! Himangshur babe Dixitar sobkini special. 😂",correct:2},
+ {q:"HIMANGSHUR JIBONOT DIXITAR STHAAN KI?",a:["JUST FRIEND","BOHUT SPECIAL","HRIDOYOR RAANI","EIBOR KI PROSNO HUDHISA?"],why:"Dixita is in a place no one else can take. ♡",correct:2},
+ {q:"DIXITAR MATOT HIMANGSHUR KI HOI?",a:["PAGOL","BOR BEYA","MOROMOR MANUH","SOBKINI"],why:"Maybe a little pagol, but only for you. 😭",correct:4},
+ {q:"HIMANGSHUE DIXITAK KETIYA BESIKOI MISS KORE?",a:["RATIPUWA","DUPORIYA","PHONE NATHAKILE","PRAY PROTITU MUHURTOT"],why:"The answer is: almost every moment. ❤️",correct:4},
+ {q:"DIXITAR RAAG UTHILE HIMANGSHUR KI HOI?",a:["HEART ATTACK","MUR KOPAL BEYA","SORRY KOI THAKE","SOBKINI EKELGE"],why:"Emergency mode activated. 😂",correct:4},
+ {q:"DIXITAR MESSAGE NAHILE HIMANGSHUE KI KORE?",a:["GHUMAI THAKE","ONLINE CHECK KORE","PURONA CHAT PORHE","GUTEI BUR"],why:"GUTEI BUR! Obviously. 👀",correct:2},
+ {q:"DIXITA NATHAKILE HIMANGSHUR PRITHIBIKHON KENEKUA H'BO?",a:["XUNXUNIA","NIRAB","ADHURA","EI PROSNOT BHABIBOLE NALAGE"],why:"Some people make the whole world feel complete. ♡",correct:3},
+ {q:"DIXITAR AGOT HIMANGSHUR ATTITUDE KOT JAI?",a:["GHOROT","BAZAAROT","DIXITAR ভৰিৰ তলত","ATTITUDE BULI KIBA ASILE NE?"],why:"Attitude? Dixitar usorot surrender! 😂",correct:1},
+ {q:"HIMANGSHUE DIXITAR PORA KI BISARE?",a:["MOROM","OXOMOYOT XOHAI","OLPO XOMOY"],why:"A little time, a lot of love, and always each other. ❤️",correct:1}
+];
+let qi=0;
+function renderQuiz(){
+ const q=questions[qi];
+ document.getElementById("quizQuestion").textContent=(qi+1)+". "+q.q;
+ const box=document.getElementById("quizAnswers");
+ box.innerHTML="";
+ q.a.forEach((a,i)=>{
+  const b=document.createElement("button");
+  b.className="answer";
+  b.textContent=a;
+  b.onclick=()=>{
+   [...box.children].forEach((x,j)=>{
+    x.disabled=true;
+    if(q.correct && j===q.correct-1) x.classList.add("correct");
+   });
+   if(q.correct && i===q.correct-1){
+    b.classList.add("correct");
+    document.getElementById("quizResult").innerHTML="Correct! ❤️";
+   }else{
+    b.classList.add("wrong");
+    if ("vibrate" in navigator) navigator.vibrate([180, 90, 180]);
+    document.getElementById("quizResult").innerHTML='<div class="tulip" aria-label="tulip flower">🌷</div><div>ITS OKAAY GAYUU , TUMI MUK VAAL NUPUA I KNOW</div>';
+   }
+   document.getElementById("nextQuiz").style.display="inline-block";
+  };
+  box.appendChild(b);
+ });
+ document.getElementById("quizResult").textContent="";
+ document.getElementById("nextQuiz").style.display="none";
+}
+document.getElementById("nextQuiz").onclick=()=>{qi=(qi+1)%questions.length;renderQuiz()};renderQuiz();
+let score=0;function updateGame(){document.getElementById("hearts").textContent="♥ ".repeat(score)+"♡ ".repeat(5-score);document.getElementById("gameResult").textContent=score===5?"You did it! Your prize: one big hug from me. ♥":"Your score: "+score+" / 5";}
+document.getElementById("heartButton").onclick=()=>{if(score<5)score++;updateGame()};document.getElementById("resetGame").onclick=()=>{score=0;updateGame()};
+</script>
+
+<audio id="bgMusic" src="Bishrut Saikia - Dakuwal (Official Audio).mp3" loop preload="auto"></audio>
+<button id="musicToggle" type="button" aria-label="Toggle background music" style="position:fixed;bottom:18px;right:18px;z-index:20;border:1px solid #f2c6d2;background:#fff8f6e6;color:#9d4059;padding:10px 16px;border-radius:999px;font:bold 13px Arial;box-shadow:0 6px 18px #8b435022;backdrop-filter:blur(6px);margin-top:0">🎵 Play Song</button>
+
+
+<script>
+(function(){
+  const audio = document.getElementById("bgMusic");
+  const btn = document.getElementById("musicToggle");
+  if (!audio || !btn) return;
+  audio.volume = 0.45;
+  function syncUI(){
+    btn.textContent = audio.paused ? "🎵 Play Song" : "🎶 Pause Song";
+  }
+  btn.addEventListener("click", (e) => {
+    e.stopPropagation();
+    if (audio.paused) {
+      audio.play().catch(() => {});
+    } else {
+      audio.pause();
+    }
+    syncUI();
+  });
+  audio.addEventListener("play", syncUI);
+  audio.addEventListener("pause", syncUI);
+  function startOnFirstInteraction(){
+    if (audio.paused) {
+      audio.play().then(syncUI).catch(() => {});
+    }
+    document.removeEventListener("pointerdown", startOnFirstInteraction);
+    document.removeEventListener("keydown", startOnFirstInteraction);
+  }
+  document.addEventListener("pointerdown", startOnFirstInteraction, { once: true });
+  document.addEventListener("keydown", startOnFirstInteraction, { once: true });
+  syncUI();
+})();
+</script>
+
+</body></html>
