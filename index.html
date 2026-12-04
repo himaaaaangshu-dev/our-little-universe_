@@ -153,42 +153,4 @@ document.getElementById("nextQuiz").onclick=()=>{qi=(qi+1)%questions.length;rend
 let score=0;function updateGame(){document.getElementById("hearts").textContent="♥ ".repeat(score)+"♡ ".repeat(5-score);document.getElementById("gameResult").textContent=score===5?"You did it! Your prize: one big hug from me. ♥":"Your score: "+score+" / 5";}
 document.getElementById("heartButton").onclick=()=>{if(score<5)score++;updateGame()};document.getElementById("resetGame").onclick=()=>{score=0;updateGame()};
 </script>
-
-<audio id="bgMusic" src="Bishrut Saikia - Dakuwal (Official Audio).mp3" loop preload="auto"></audio>
-<button id="musicToggle" type="button" aria-label="Toggle background music" style="position:fixed;bottom:18px;right:18px;z-index:20;border:1px solid #f2c6d2;background:#fff8f6e6;color:#9d4059;padding:10px 16px;border-radius:999px;font:bold 13px Arial;box-shadow:0 6px 18px #8b435022;backdrop-filter:blur(6px);margin-top:0">🎵 Play Song</button>
-
-
-<script>
-(function(){
-  const audio = document.getElementById("bgMusic");
-  const btn = document.getElementById("musicToggle");
-  if (!audio || !btn) return;
-  audio.volume = 0.45;
-  function syncUI(){
-    btn.textContent = audio.paused ? "🎵 Play Song" : "🎶 Pause Song";
-  }
-  btn.addEventListener("click", (e) => {
-    e.stopPropagation();
-    if (audio.paused) {
-      audio.play().catch(() => {});
-    } else {
-      audio.pause();
-    }
-    syncUI();
-  });
-  audio.addEventListener("play", syncUI);
-  audio.addEventListener("pause", syncUI);
-  function startOnFirstInteraction(){
-    if (audio.paused) {
-      audio.play().then(syncUI).catch(() => {});
-    }
-    document.removeEventListener("pointerdown", startOnFirstInteraction);
-    document.removeEventListener("keydown", startOnFirstInteraction);
-  }
-  document.addEventListener("pointerdown", startOnFirstInteraction, { once: true });
-  document.addEventListener("keydown", startOnFirstInteraction, { once: true });
-  syncUI();
-})();
-</script>
-
 </body></html>
